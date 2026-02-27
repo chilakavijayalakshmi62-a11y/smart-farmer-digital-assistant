@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Farmer Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🌾 Smart Farmer Digital Assistant</h1>
+
+    <form id="cropForm">
+        <label>Soil Type:</label>
+        <select id="soil">
+            <option value="black">Black</option>
+            <option value="red">Red</option>
+        </select>
+
+        <label>Season:</label>
+        <select id="season">
+            <option value="kharif">Kharif</option>
+            <option value="rabi">Rabi</option>
+        </select>
+
+        <button type="button" onclick="recommendCrop()">Submit</button>
+    </form>
+
+    <h2 id="result"></h2>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
